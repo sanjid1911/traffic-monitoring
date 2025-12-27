@@ -14,7 +14,6 @@ An end-to-end Computer Vision project that detects, tracks, and counts vehicles 
 
 ## 📸 Dashboard Screenshot
 ![Dashboard Interface](assets/dashboard.jpg)
-*(Make sure to save your own screenshot as 'assets/dashboard.png')*
 
 ## 🛠️ Tech Stack
 - **Python 3.11**
